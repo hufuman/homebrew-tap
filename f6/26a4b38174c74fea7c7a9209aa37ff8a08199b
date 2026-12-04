@@ -1,0 +1,21 @@
+Casks/lidkeeper.rb
+  s_1af09da72d86e7::t_cb9d4e292adf83 1-29
+README.md
+  s_1af09da72d86e7::t_6b0085a44836de 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "f626a4b38174c74fea7c7a9209aa37ff8a08199b",
+  "prompts": {},
+  "sessions": {
+    "s_1af09da72d86e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87c78931-01dd-45c9-b931-d0d6fa4a4419",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "huhang <h_hu@trip.com>"
+    }
+  }
+}
