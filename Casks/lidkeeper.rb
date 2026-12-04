@@ -4,7 +4,7 @@ cask "lidkeeper" do
 
   url "https://github.com/hufuman/LidKeeper/releases/download/v#{version}/LidKeeper-#{version}.zip"
   name "LidKeeper"
-  desc "Keep your MacBook awake with the lid closed, with overheat protection"
+  desc "Keeps the Mac awake with the lid closed so AI agents keep running"
   homepage "https://dotapps.dev/en/lidkeeper/"
 
   livecheck do
