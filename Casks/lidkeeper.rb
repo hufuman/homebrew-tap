@@ -1,6 +1,6 @@
 cask "lidkeeper" do
-  version "1.0"
-  sha256 "a4c0e452a8240f2b843374c1a7509a0af91a753c183da57f1eb6a9b14893ae25"
+  version "1.0.1"
+  sha256 "64bcfab38260df4ea329fc78a0d024debafb9861cfff0a96c02afcf4c912b0aa"
 
   url "https://github.com/hufuman/LidKeeper/releases/download/v#{version}/LidKeeper-#{version}.zip"
   name "LidKeeper"
@@ -21,9 +21,4 @@ cask "lidkeeper" do
             delete: "/etc/sudoers.d/lidkeeper"
 
   zap trash: "~/Library/Preferences/com.dot.lidkeeper.plist"
-
-  caveats <<~EOS
-    LidKeeper is ad-hoc signed, not notarized. If macOS refuses to open it, run:
-      xattr -dr com.apple.quarantine "#{appdir}/LidKeeper.app"
-  EOS
 end
